@@ -24,8 +24,12 @@ function classificarIMC($imc){
 
 }
 
-$valorIMC = 22.30;
+if(isset($_POST["imc"])){
 
-classificarIMC($valorIMC);
+    $valorIMC = $_POST["imc"];
+
+    classificarIMC($valorIMC);
+
+}
 
 ?>
